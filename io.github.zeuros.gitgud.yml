@@ -77,8 +77,8 @@ modules:
 
     sources:
       - type: archive
-        url: https://github.com/zeuros/gitgud/archive/refs/tags/v2.14.1.tar.gz
-        sha256: cec513eff0b7d584ffa4217f528749b1f2263255f6237b947bcee5cef972c8de
+        url: https://github.com/zeuros/gitgud/archive/refs/tags/v2.15.0.tar.gz
+        sha256: 6d9a101fe9bed37ee87a56414c70b36307f5f7ebadc4c32be4c36f691a11d55f
 
       # Generated from the tag's lockfiles by flatpak-builder-tools: flatpak-cargo-generator and flatpak-node-generator
       - cargo-sources.json
